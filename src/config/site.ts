@@ -6,10 +6,10 @@ export const siteConfig = {
   author: {
     name: "HANYUNSEONG",
     email: "hanyunseong.dev@gmail.com",
-    github: "https://github.com/HANYUNSEONG",
+    github: "https://github.com/hanyunseong",
     linkedin: "https://www.linkedin.com/in/yunseong-han-8753a0245",
   },
-  repository: "https://github.com/HANYUNSEONG/hanyunseong-log-v2",
+  repository: "https://github.com/hanyunseong/hanyunseong-log-v2",
   // https://giscus.app 에서 저장소를 입력하면 확인할 수 있습니다.
   giscus: {
     repo: "HANYUNSEONG/hanyunseong-log-v2-comments",
